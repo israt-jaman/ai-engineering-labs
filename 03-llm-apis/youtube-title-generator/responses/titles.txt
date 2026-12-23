@@ -1,0 +1,11 @@
+Here are **five punchy, SEO‑friendly titles** for a beginner‑level OpenAI tutorial, each paired with a short note explaining why it’s likely to attract clicks and subscribers:
+
+| # | Title | Why it Works |
+|---|-------|--------------|
+| 1 | **OpenAI 101: Your First Step to AI Mastery** | Uses the classic “101” beginner tag, signals a clear, approachable start, and includes the keyword “OpenAI” right away – perfect for people searching for an introductory guide. |
+| 2 | **Start Building AI: A Beginner’s Guide to OpenAI** | Emphasizes action (“Start Building AI”) and positions the video as a practical, step‑by‑step manual, making it attractive for viewers who want to *do* something immediately. |
+| 3 | **OpenAI for Newbies: Zero to ChatGPT in 5 Minutes** | Combines a time‑promise (“5 Minutes”) with the enticing result (“Zero to ChatGPT”), and the word “Newbies” assures novices that it’s tailored to them. |
+| 4 | **Your First OpenAI Project: Step‑by‑Step Walkthrough** | Highlights a tangible outcome (“Your First Project”) and guarantees a detailed walkthrough, which helps build confidence that the video will actually show how to create something. |
+| 5 | **Unlocking OpenAI: Easy Setup & Your First AI Model** | “Unlocking” evokes curiosity, while “Easy Setup” and “First AI Model” give a clear, quick‑win promise that will pull viewers who are ready to start building right away. |
+
+Feel free to mix and match wording, but keep the core elements—clear beginner focus, keyword placement, and a concrete benefit—so the titles continue to resonate with your target audience.
